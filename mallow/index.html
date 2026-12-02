@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mallow: a soft robot for art sessions in dementia care</title>
+<meta name="description" content="Memory fades. Feeling stays. Mallow replays how she made her painting, so she can feel it again. Concept design for the Stanford Longevity Design Challenge 2026–27.">
+<meta property="og:title" content="Mallow">
+<meta property="og:description" content="Memory fades. Feeling stays. Mallow replays how she made her painting, so she can feel it again.">
+<meta property="og:image" content="https://meetgordon.ai/mallow/assets/poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Jost:wght@500;600;700;800&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#151515;--ink2:#5F5F5C;--line:#D8D8D4;--paper2:#F5F5F3;--straw:#F4CFCB;--straw-d:#D2625C;--pist:#CFE0C2;--pist-d:#5E8A4E;--van:#F5E6B8;--van-d:#B8892A;--dark:#252220}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 "Figtree",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 44px}
+section.wrap{padding-top:120px}
+h1,h2,h3{font-family:"Jost",sans-serif;margin:0;letter-spacing:-.02em}
+.word{font:800 clamp(64px,11vw,168px)/.9 "Jost",sans-serif;letter-spacing:-.045em;text-transform:lowercase;margin:0 0 34px -.04em;white-space:nowrap}
+.mo{position:relative;display:inline-block;width:.53em;height:.53em;margin:0 .035em 0 .02em;border-radius:50%;vertical-align:-.012em;background:radial-gradient(circle at 38% 34%,#FBE3E0 0,var(--straw) 58%,#EBB9B4 100%)}
+.mo::before,.mo::after{content:"";position:absolute;border-radius:50%;border:.011em solid rgba(140,60,55,.3)}
+.mo::before{inset:20%}.mo::after{inset:33%}
+h2{font-weight:700;font-size:clamp(30px,3.6vw,48px);line-height:1.1;max-width:22em}
+h2 em,.acc{font-style:normal;color:var(--straw-d)}
+h3{font-weight:600;font-size:22px;margin:0 0 6px}
+p{margin:0 0 14px;max-width:66ch}
+.lead{font-size:22px;line-height:1.45;color:var(--ink2);margin-top:18px}
+.small{font-size:15px;line-height:1.5;color:var(--ink2)}
+.k{font:500 14px "Jost",sans-serif;letter-spacing:.02em;color:var(--ink2);margin:0 0 6px}
+.q{font:italic 400 clamp(26px,3vw,40px)/1.25 "Lora",Georgia,serif;margin:0;max-width:26em}
+.q+.who,.who{font:500 15px "Jost",sans-serif;color:var(--ink2);margin:12px 0 0}
+.bar{border-left:1.5px solid var(--ink);padding-left:22px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cols>div{border-left:1.5px solid var(--ink);padding:4px 26px 0 22px}
+.dot::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:9px;background:var(--pist-d)}
+.dot.s::before{background:var(--straw-d)}.dot.v::before{background:var(--van-d)}
+figure{margin:0}
+figcaption{font-size:14.5px;color:var(--ink2);margin-top:8px}
+.frame{box-shadow:0 0 0 1px var(--line)}
+/* hero */
+header{padding:34px 0 0}
+.top{font:500 15px "Jost",sans-serif;color:var(--ink2);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end;margin-top:22px}
+.hero .word{font-size:clamp(84px,15vw,236px);margin-bottom:26px}
+.slogan{font:italic 500 clamp(28px,3.2vw,42px)/1.14 "Lora",Georgia,serif;margin:0 0 10px}
+.slogan2{font:italic 400 clamp(20px,2vw,27px)/1.32 "Lora",Georgia,serif;margin:0 0 22px;max-width:24em}
+.pos{font:600 21px/1.3 "Jost",sans-serif;margin:0 0 12px;max-width:26em}
+.cred{display:flex;flex-wrap:wrap;margin:44px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.cred div{padding:0 30px 8px 0;margin-right:30px;border-right:1px solid #BEBEB9}
+.cred div:last-child{border-right:0}
+.cred dt{font:500 13px "Jost",sans-serif;color:var(--ink2);margin:0}
+.cred dd{margin:0;font-size:15.5px}
+.film{position:relative;aspect-ratio:16/9;background:#000;margin-top:34px}
+.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* blocks */
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:34px 0 0}
+.strip figure img{aspect-ratio:1.29;object-fit:cover;width:100%}
+.poses figure img{aspect-ratio:.82;object-fit:cover;width:100%}
+.poses b{display:block;font:600 19px "Jost",sans-serif;margin:12px 0 4px}
+.poses p{font-size:16px;line-height:1.45;margin:0}
+.lost{font:700 clamp(30px,3.4vw,46px)/1.25 "Jost",sans-serif;color:var(--ink2);margin:0 0 18px}
+.lost s{text-decoration-color:var(--straw-d);text-decoration-thickness:4px}
+.big{font:800 clamp(60px,7vw,104px)/1 "Jost",sans-serif;letter-spacing:-.03em;margin:0}
+.hmw{margin-top:54px;padding:30px 0 0;border-top:1.5px solid var(--ink)}
+.hmw .t{font:700 28px "Jost",sans-serif;color:var(--straw-d);text-transform:lowercase;margin:0 0 6px}
+.hmw p{font:600 clamp(22px,2.5vw,32px)/1.25 "Jost",sans-serif;max-width:30em;margin:0}
+.chg{padding:18px 0 16px 22px;border-left:3px solid var(--pist-d);margin:0 0 18px}
+.chg.s{border-color:var(--straw-d)}.chg.v{border-color:var(--van-d)}
+.chg .was{font-size:17px;color:var(--ink2);text-decoration:line-through;margin:0 0 4px}
+.chg .now{font:600 23px/1.25 "Jost",sans-serif;margin:0 0 6px;max-width:26em}
+.chg .by{font:500 14px "Jost",sans-serif;color:var(--ink2);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--ink);margin-top:34px}
+.steps>div{padding:18px 24px 0 0}
+.steps .n{font:800 32px "Jost",sans-serif;margin:0 0 4px}
+.steps .n.a{color:var(--pist-d)}.steps .n.b{color:var(--straw-d)}
+.steps p{font-size:16.5px;line-height:1.45;margin:0}
+.ask{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}
+.ask p{font:italic 400 19px/1.3 "Lora",Georgia,serif;margin:0}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px}
+.nums>div{border-left:1.5px solid var(--ink);padding:0 22px}
+.nums b{display:block;font:800 clamp(34px,4vw,58px)/1.02 "Jost",sans-serif;letter-spacing:-.02em;margin:14px 0 12px}
+.nums span{font-size:15px;line-height:1.4;color:var(--ink2);display:block}
+.money{display:flex;gap:44px;flex-wrap:wrap;margin:26px 0 0}
+.money b{font:800 40px "Jost",sans-serif;display:block;line-height:1}
+.money span{font-size:15px;color:var(--ink2)}
+.team{width:100%;border-collapse:collapse;margin-top:30px}
+.team td{padding:12px 18px 12px 0;border-top:1px solid var(--line);vertical-align:middle;font-size:16px;line-height:1.35}
+.team tr:last-child td{border-bottom:1px solid var(--line)}
+.team img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+.team .n{font:600 23px "Jost",sans-serif;white-space:nowrap}
+.logos{display:flex;gap:34px;align-items:center;flex-wrap:wrap;margin-top:30px}
+.logos img{height:40px;width:auto}
+.thx{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:10px}
+.thx>div{border-left:1.5px solid var(--ink);padding:10px 20px 0}
+.thx h3{font-size:27px}
+.thx .r{font-size:14.5px;line-height:1.35;color:var(--ink2);margin:0 0 12px;min-height:80px}
+.thx p{font-size:17px;line-height:1.4;margin:0}
+.dark{background:var(--dark);color:#fff;margin-top:110px;padding:110px 0 100px}
+.dark .q{font-size:clamp(30px,4.2vw,60px);max-width:22em}
+.dark .q em{font-style:italic;color:var(--straw)}
+.dark .who{color:#fff}
+.dark .sig{margin-top:60px;font-size:20px;max-width:44em;color:#fff}
+.dark .sig b{font:800 26px "Jost",sans-serif;text-transform:lowercase;letter-spacing:-.02em;margin-right:12px}
+footer{padding:26px 0 40px;font-size:14px;line-height:1.5;color:#8C8C88}
+footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:14px}
+@media (max-width:900px){
+  .wrap{padding:0 22px}section.wrap{padding-top:76px}
+  .hero,.grid2{grid-template-columns:1fr;gap:34px}
+  .grid3,.grid4,.steps,.nums,.thx,.ask{grid-template-columns:1fr 1fr;gap:22px}
+  .cols>div,.nums>div,.thx>div{margin-bottom:8px}
+  .strip{grid-template-columns:repeat(5,1fr);gap:4px}
+  .team td:nth-child(3),.team td:nth-child(4){display:none}
+  .cred div{border-right:0;margin-right:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="top"><span>Stanford Longevity Design Challenge 2026–27 · Concept design</span><span>Social Connection and Human Interaction</span></div>
+  <div class="hero">
+    <div>
+      <h1 class="word" aria-label="Mallow">mall<span class="mo" aria-hidden="true"></span>w</h1>
+      <p class="slogan">Memory fades. Feeling stays.</p>
+      <p class="slogan2">Mallow replays how she made her painting, so she can feel it again.</p>
+      <p class="pos">Soft tabletop robots, shaped like marshmallows, for art sessions in dementia care.</p>
+      <p>It shows people living with dementia how they made their painting, so the pride of making it can be felt again and shared with family.</p>
+    </div>
+    <figure>
+      <video class="frame" src="assets/replay.mp4" autoplay muted loop playsinline poster="assets/r5.jpg" aria-label="A painting appears step by step: ink, then color, then gold and glitter, then a white mat"></video>
+      <figcaption>What she gets back: one minute of how she made it. (Simulated painting, following the steps of a real session.)</figcaption>
+    </figure>
+  </div>
+  <dl class="cred">
+    <div><dt>Category</dt><dd>Social Connection and Human Interaction</dd></div>
+    <div><dt>Platform</dt><dd>Custom-built robot</dd></div>
+    <div><dt>Fieldwork</dt><dd>Four interviews, one art session observed</dd></div>
+    <div><dt>Team</dt><dd>Five students, four schools</dd></div>
+    <div><dt>Stage</dt><dd>Concept; not yet built or tested</dd></div>
+  </dl>
+  <div class="film"><iframe src="https://www.youtube-nocookie.com/embed/49llOiP20RA?rel=0" title="Mallow concept film, 89 seconds" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+  <p class="small" style="margin-top:10px">Concept film, 89 seconds, with captions and music.</p>
+</header>
+
+<section class="wrap" id="dementia">
+  <p class="word">dementia</p>
+  <h2>We keep asking what dementia has taken. <em>We rarely ask what feeling can still do.</em></h2>
+  <div class="grid2" style="margin-top:44px">
+    <div>
+      <p class="k">The usual picture</p>
+      <p class="lost"><s>Words.</s> <s>Recent memory.</s><br><s>Logic.</s> <s>Planning.</s></p>
+      <p>“People lose language, logic, organizational tasks, executive functioning, that’s what they lose.”</p>
+      <p class="small">Meredith, facilitator of Opening Minds through Art (OMA) at Goddard House</p>
+    </div>
+    <div>
+      <p class="big">1 in 3</p>
+      <p style="margin-top:14px">Nearly one in three Americans 65 and older was living with dementia (10%) or mild cognitive impairment (22%) in 2016, the latest national estimate (Manly et al., 2022).</p>
+    </div>
+  </div>
+  <div class="bar" style="margin-top:50px">
+    <p class="k">What we rarely ask about</p>
+    <p class="q">“We know the feeling but don’t know the plot. … We’re still here in emotion and spirit if only you could find us.”</p>
+    <p class="who">A person diagnosed with dementia, quoted in OMA’s volunteer training</p>
+  </div>
+</section>
+
+<section class="wrap" id="art">
+  <p class="word">the art table</p>
+  <h2>What moves her, <em>moves her hands.</em></h2>
+  <p class="lead">At the art table, feeling comes first. This is what OMA’s facilitators see; we believe feeling can invite action, and we want to test it.</p>
+  <div class="grid3 cols" style="margin-top:44px">
+    <div><h3 class="dot v">What stays</h3><p>“They save … creativity, imagination, rhythm.” Hand them the brush and “they know what to do.” <span class="small">Meredith</span></p></div>
+    <div><h3 class="dot s">Art</h3><p>Abstract art needs no words and has no wrong answer, so every mark is the artist’s own choice.</p></div>
+    <div><h3 class="dot">Opening Minds through Art</h3><p>OMA, from Miami University, has paired people living with dementia, whom it calls artists, with trained volunteers since 2007. In about an hour, each artist makes one abstract painting, step by step. It is art for well-being, not a treatment.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:54px">
+    <div class="bar"><p class="q">“We might not be talking, but we’re connected.”</p><p class="who">Meredith, OMA facilitator</p></div>
+    <div class="bar"><p class="q">“I’ve happy cried more in like three years than my whole life.”</p><p class="who">Amy, Director of OMA</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="gap">
+  <h2>She may forget painting it. <em>The feeling stays.</em></h2>
+  <div class="grid2" style="margin-top:40px">
+    <div>
+      <p>Ruth lives in dementia care. She called her painting</p>
+      <p class="q bar" style="margin:6px 0 26px">Blue Bird on the Moon</p>
+      <p style="font:600 25px/1.25 Jost,sans-serif;max-width:20em">Then the session ends, and almost nothing of how she made it leaves the room.</p>
+      <p class="small">In a study of 17 people with Alzheimer’s, the sadness from a film lasted up to 30 minutes, even when they could no longer recall the film (Guzmán-Vélez et al., 2014). Her pride may outlast the memory of painting too, with nothing to hold on to: no photo of the session, only a finished sheet. Ruth is a composite of the artists we met; the painting’s name is real.</p>
+    </div>
+    <div>
+      <p class="k">What we heard</p>
+      <div class="bar" style="margin-bottom:22px"><p class="q" style="font-size:26px">“Every single work that comes out of it is artistic, it is art. And it’s so significant when the resident sees that too.”</p><p class="who">Navdeep, intern at Goddard House</p></div>
+      <div class="bar"><p class="q" style="font-size:26px">“They’re so proud … even if they don’t remember creating the art.”</p><p class="who">Amy, Director of OMA</p></div>
+    </div>
+  </div>
+  <div class="hmw">
+    <p class="t">how might we</p>
+    <p>help people living with dementia keep the pride of what they make, after the memory of making it fades, and share it with the people who love them?</p>
+  </div>
+</section>
+
+<section class="wrap" id="replay">
+  <p class="word">her replay</p>
+  <h2>“Did I make this?” Mallow lets her watch it happen.</h2>
+  <div class="strip">
+    <figure><img class="frame" src="assets/r1.jpg" alt="Step 1 of 5: ink drops" loading="lazy"><figcaption>Ink drops</figcaption></figure>
+    <figure><img class="frame" src="assets/r2.jpg" alt="Step 2 of 5: the tray tilts and the ink runs" loading="lazy"><figcaption>The tray tilts</figcaption></figure>
+    <figure><img class="frame" src="assets/r3.jpg" alt="Step 3 of 5: washes and color" loading="lazy"><figcaption>Washes and color</figcaption></figure>
+    <figure><img class="frame" src="assets/r4.jpg" alt="Step 4 of 5: gold, silver and glitter" loading="lazy"><figcaption>Gold, silver, glitter</figcaption></figure>
+    <figure><img class="frame" src="assets/r5.jpg" alt="Step 5 of 5: the white mat goes on" loading="lazy"><figcaption>The white mat goes on</figcaption></figure>
+  </div>
+  <div class="grid2" style="margin-top:36px">
+    <p style="font-size:21px;line-height:1.45">A week later she may not know the painting is hers. “They connect with it when they see it again,” Amy, the director of OMA, told us. The replay is meant to be that second meeting: one minute, from the first drop of ink to the white mat.</p>
+    <div>
+      <p style="font-size:21px;line-height:1.45">She sees it first, with her partner, at the start of her next session.</p>
+      <p class="small">Mallow edits the session down to one minute: it skips the long pauses and shows the painting in stages. Whatever her hand covers is captured once the hand moves away. Every frame is a real picture of her paper; nothing is generated. (The frames above are simulated.)</p>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:64px;align-items:center">
+    <div>
+      <h2 style="font-size:clamp(26px,3vw,38px)">More of the people who love her can share in what she makes and feels.</h2>
+      <p class="small" style="margin-top:14px">Her son, for one. If she says yes, the replay reaches family who were not in the room and gives them a way to begin. A scenario we want to test, not a result.</p>
+      <div class="grid2" style="gap:28px;margin-top:26px">
+        <div class="bar"><h3 class="acc">Before</h3><p>Sunday visit. A painting hangs by her door. “Did you make this?” She isn’t sure. They talk about the weather.</p></div>
+        <div class="bar"><h3 class="acc">After</h3><p>On Thursday the replay reached him. On Sunday he says, “You started with the black ink.” She looks at the painting and starts telling him about it.</p></div>
+      </div>
+    </div>
+    <figure><img src="assets/after.jpg" alt="Pen sketch: on a Sunday visit she points up at her framed painting and tells her son about it" loading="lazy"><figcaption>An illustration of a scene we imagined.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" id="mallow">
+  <p class="word" aria-label="mallow">mall<span class="mo" aria-hidden="true"></span>w</p>
+  <h2>It sits by her paper like a small lamp. People do the talking.</h2>
+  <p class="lead">Three Mallows stack on one dock. Each rolls to one artist and lights her page. The paper moves as she works, so Mallow moves to keep it in view. It adds no words of its own, and one squeeze pauses it.</p>
+  <video class="frame" style="margin-top:34px;width:100%" src="assets/rollout.mp4" autoplay muted loop playsinline poster="assets/hero.jpg" aria-label="Three Mallows roll from the dock to three sheets of paper"></video>
+  <div class="grid4 poses" style="margin-top:28px">
+    <figure><img src="assets/pose_watch.jpg" alt="Watching: beside the paper with its light on" loading="lazy"><b>Watching</b><p>Beside her paper, light on, lens on the page.</p></figure>
+    <figure><img src="assets/pose_shift.jpg" alt="Seeing past a hand: it has moved along the edge of the paper" loading="lazy"><b>Seeing past a hand</b><p>When a hand covers the page, it inches along the paper’s edge for a clearer view.</p></figure>
+    <figure><img src="assets/pose_listen.jpg" alt="Listening: turned toward the speaker" loading="lazy"><b>Listening</b><p>One press from her partner, and the dock repeats the words in the other’s language. A second language is often lost first.</p></figure>
+    <figure><img src="assets/pose_pause.jpg" alt="Paused: turned away with its light off" loading="lazy"><b>Paused</b><p>One squeeze from anyone: it turns away, and its light and camera switch off.</p></figure>
+  </div>
+</section>
+
+<section class="wrap" id="privacy">
+  <p class="word">her call</p>
+  <h2>It looks at her paper, not her face, and she has the first look and the final say.</h2>
+  <p class="lead">She may not remember that a camera was on the table. So the lens sits low and points down at the paper.</p>
+  <div class="grid2" style="margin-top:36px;align-items:center">
+    <figure><img class="frame" src="assets/side.jpg" alt="Side view: the lens’s view stays below a seated person’s face" loading="lazy"><figcaption>Blue: what the lens can see. Dashed line: lens height. Gray: a seated person, drawn as a schematic. A face lowered to table height could enter the frame; an on-device face blur guards that case.</figcaption></figure>
+    <div>
+      <div class="chg"><h3>Never saved</h3><p>Faces, video of the room, or anything anyone says. Translation happens live and leaves nothing behind.</p></div>
+      <div class="chg s"><h3>Saved</h3><p>Pictures of the paper, cropped to the sheet, on the device only.</p></div>
+      <div class="chg v"><h3>Her call</h3><p>She sees her replay before anyone else. Nothing leaves the table unless she says yes. Once it is sent, or if she says no, the device deletes its copy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="process">
+  <p class="word">what changed</p>
+  <h2>We came to sense emotions. A facilitator’s “no” made Mallow simpler.</h2>
+  <div class="grid2" style="margin-top:44px">
+    <div>
+      <p class="q" style="font-size:clamp(40px,5vw,64px)">“The fun part of my job.”</p>
+      <p class="lead" style="font-size:19px">Meredith, OMA facilitator at Goddard House, on getting to know each person. She would not want a machine to read their emotions for her.</p>
+      <p class="bar" style="margin-top:26px"><b>What she asked for instead:</b> translation. “If English is your second language, you tend to lose, you lose it first.” One press, and the dock says it again in the other’s language.</p>
+    </div>
+    <div>
+      <div class="chg"><p class="was">Sense emotions and coach the volunteers</p><p class="now">No prompts, no scores. Mallow only keeps the making.</p><p class="by">After the facilitator’s no, Nov 16</p></div>
+      <div class="chg s"><p class="was">The family receives the replay</p><p class="now">She sees it first, and decides who else does.</p><p class="by">After our guest critic, Nov 17</p></div>
+      <div class="chg v"><p class="was">A tall, jointed tower beside each artist</p><p class="now">One low Mallow beside each artist, its lens on the paper, never on a face.</p><p class="by">After our instructor and studio advisor, Nov 25</p></div>
+    </div>
+  </div>
+  <div class="grid3" style="gap:14px;margin-top:54px;align-items:start">
+    <figure><img class="frame" src="assets/sk_left.jpg" alt="A notebook page of hand sketches of small robot bodies, each with the camera marked" loading="lazy"></figure>
+    <figure><img class="frame" src="assets/sk_right.jpg" alt="A second notebook page of hand sketches" loading="lazy"></figure>
+    <figure><img class="frame" src="assets/m_split.jpg" alt="3D model: three marshmallows apart on a table beside three paintings" loading="lazy"><figcaption>We sketched a dozen bodies for one small camera, modeled one tower, then split it into three. Hand sketches by Lesley Chung.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" id="parts">
+  <p class="word">parts</p>
+  <h2>The feeling is the new part. <em>Everything else</em> can be bought today.</h2>
+  <figure style="margin-top:30px;background:var(--paper2)"><img src="assets/exploded.jpg" alt="Exploded view of one Mallow and the dock: silicone skin on a printed shell, squeeze sensor, warm light, camera board with Wi-Fi, battery, two geared motors and wheels; the dock holds a light ring, a four-microphone array, a small computer with an AI board and a speaker" loading="lazy" style="margin:0 auto"></figure>
+  <div class="money">
+    <div><b>$120</b><span>one Mallow</span></div>
+    <div><b>$650</b><span>the dock, shells and light</span></div>
+    <div><b>$1,000</b><span>a table of three, as a prototype</span></div>
+  </div>
+  <p style="margin-top:22px">Made by the thousand, a table comes to about half: $530 in our lower estimate, or about $0.60 to $1.40 for each artist at each session if it is used twice a week for three years.</p>
+</section>
+
+<section class="wrap" id="next">
+  <p class="word">next</p>
+  <h2>The cheapest test first: printed Mallows, a phone, and one real art session.</h2>
+  <div class="steps">
+    <div><p class="n a">01/</p><p class="k">Now</p><h3>Looks-like model</h3><p>A dozen hand sketches, a Blender model, and print files for three Mallows and the dock.</p></div>
+    <div><p class="n b">02/</p><p class="k">Next</p><h3>A hand-run test at a real table</h3><p>Printed Mallows sit by the papers. A phone on a stand photographs only the paper. We make the one-minute replays by hand.</p></div>
+    <div><p class="n">03/</p><p class="k">Then</p><h3>Works-like prototype</h3><p>Replay pipeline first, on recorded footage. Rolling comes after.</p></div>
+    <div><p class="n">04/</p><p class="k">Then</p><h3>Soft shell, field test</h3><p>Silicone over the printed frames, then several sessions with facilitators and families.</p></div>
+  </div>
+  <p class="k" style="margin-top:34px">What step 2 has to answer</p>
+  <div class="ask" style="margin-top:6px">
+    <p>Does she enjoy watching her replay?</p><p>Does a moving Mallow interest her or worry her?</p><p>Does her family care?</p><p>Does the facilitator accept a lens at the table?</p><p>After she watches, does she reach for the brush sooner?</p>
+  </div>
+  <p class="small" style="margin-top:26px">Not yet done: we have not interviewed a family member, and Mallow has not been built or tested.</p>
+</section>
+
+<section class="wrap" id="scale">
+  <h2>57 million people live with dementia. <em>What they feel</em> is still there to be found.</h2>
+  <div class="nums">
+    <div><b>57 million</b><span>people living with dementia worldwide in 2021 (WHO)</span></div>
+    <div><b>139 million</b><span>projected by 2050, up from 55 million in 2019 (WHO, 2021)</span></div>
+    <div><b>$1.3 trillion</b><span>what dementia cost the world in 2019 (WHO)</span></div>
+    <div><b>Nearly 13 million</b><span>Americans give unpaid care to a family member or friend with dementia (Alzheimer’s Association, 2026)</span></div>
+  </div>
+  <p style="margin-top:34px">It starts at one art table. OMA has been replicated in more than 150 locations in the U.S. and Canada (Miami University, 2019). Each Mallow works beside one artist, so a program can start with one and add more.</p>
+</section>
+
+<section class="wrap" id="team">
+  <p class="word">team</p>
+  <h2>Five students across four schools: interaction design, UX and occupational therapy.</h2>
+  <div class="logos">
+    <img src="assets/logo_sva.png" alt="School of Visual Arts"><img src="assets/logo_ecu.svg" alt="Emily Carr University of Art + Design" style="height:48px"><img src="assets/logo_scad_seal.png" alt="" style="height:52px;margin-right:-22px"><img src="assets/logo_scad.png" alt="Savannah College of Art and Design"><img src="assets/logo_nyu.png" alt="NYU Steinhardt" style="height:24px">
+  </div>
+  <table class="team">
+    <tr><td><img src="assets/t_gordon.jpg" alt=""></td><td class="n">Gordon Cheng</td><td>School of Visual Arts</td><td>MFA Interaction Design, 2nd year</td><td>Team lead; concept, field research, robot design</td></tr>
+    <tr><td><img src="assets/t_abbie.jpg" alt=""></td><td class="n">Abbie Lai</td><td>Emily Carr University of Art + Design</td><td>MDes Interaction Design, 1st year</td><td>Concept critique; the partner’s moment after the session</td></tr>
+    <tr><td><img src="assets/t_lesley.jpg" alt=""></td><td class="n">Lesley Chung</td><td>Savannah College of Art and Design</td><td>UX Design, 1st year</td><td>Form sketches and industrial design</td></tr>
+    <tr><td><img src="assets/t_ying.jpg" alt=""></td><td class="n">Ying Chung</td><td>School of Visual Arts</td><td>MFA Interaction Design</td><td>Research on nonverbal communication</td></tr>
+    <tr><td><img src="assets/t_yaritza.jpg" alt=""></td><td class="n">Yaritza Serrato</td><td>New York University</td><td>Occupational Therapy (OTD), Class of 2029</td><td>Occupational therapy review; autonomy and adoption</td></tr>
+  </table>
+  <p class="small" style="margin-top:14px">Studio Partnership II, School of Visual Arts. Instructor Pinar Guvenc. Studio advisor Michael Tranquilli, occupational therapist, NYU.</p>
+</section>
+
+<section class="wrap" id="thanks">
+  <p class="word">thank y<span class="mo" aria-hidden="true"></span>u</p>
+  <div class="thx">
+    <div><h3>Sophia</h3><p class="r">Art healing coach, @authenticradio.lab. Led multilingual art groups for older adults in New York’s Chinatown</p><p>Our first interview, where this began.</p></div>
+    <div><h3>Amy</h3><p class="r">Director of Opening Minds through Art, Scripps Gerontology Center, Miami University</p><p>Two interviews, and the door to OMA’s volunteer training.</p></div>
+    <div><h3>Meredith</h3><p class="r">OMA facilitator at Goddard House, near Boston</p><p>Let us sit in on a session, then told us what to drop.</p></div>
+    <div><h3>Navdeep</h3><p class="r">Intern at Goddard House</p><p>Described what the art table looks like from the inside.</p></div>
+    <div><h3>The artists</h3><p class="r">and the student volunteer at Goddard House</p><p>Let us sit beside them for an hour.</p></div>
+  </div>
+  <p class="small" style="margin-top:28px">And to Opening Minds through Art (OMA) and to Goddard House.</p>
+</section>
+
+<div class="dark">
+  <div class="wrap">
+    <p class="q">“When we can see each other and <em>be seen</em>, that’s humanity in its highest form.”</p>
+    <p class="who">Amy, Director of Opening Minds through Art</p>
+    <p class="sig"><b>mallow</b> Memory fades. Feeling stays. Mallow replays how she made her painting, so she can feel it again.</p>
+  </div>
+</div>
+
+<footer class="wrap">
+  <p>About the pictures: the robot images are 3D renders. The paintings are code simulations of the steps of an OMA session, not an artist’s work. The pen sketch of the Sunday visit is an AI-generated illustration of a scene we imagined. No resident is shown.</p>
+  <div class="row"><span>Mallow</span><span>Stanford Longevity Design Challenge · Concept design · 2026–27</span><span>Music in the film: Illuminate, licensed through Audiio</span></div>
+</footer>
+
+</body>
+</html>
